@@ -1,0 +1,32 @@
+{
+  "name": "leitweg-id-iso7064-js",
+  "version": "1.0.0",
+  "description": "Zero-dependency ISO 7064 Mod 97-10 validator, check-digit calculator, and German Bund/L\u00e4nder prefix dataset for XRechnung Leitweg-ID (BT-10).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "homepage": "https://erechnungtools.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shz80808-byte/leitweg-id-iso7064-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shz80808-byte/leitweg-id-iso7064-js/issues"
+  },
+  "keywords": [
+    "leitweg-id",
+    "xrechnung",
+    "e-rechnung",
+    "iso-7064",
+    "mod-97-10",
+    "en16931",
+    "zugferd",
+    "kosit"
+  ]
+}

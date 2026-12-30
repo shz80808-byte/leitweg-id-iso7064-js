@@ -1,0 +1,116 @@
+[
+  {
+    "prefix": "991",
+    "jurisdiction": "Bund (unmittelbare Bundesverwaltung)",
+    "portal": "ZRE (xrechnung.bund.de)",
+    "note": "Präfix 991 für Bundesministerien & Bundesbehörden"
+  },
+  {
+    "prefix": "992",
+    "jurisdiction": "Bund (mittelbare Bundesverwaltung / ZRE)",
+    "portal": "ZRE / OZG-RE",
+    "note": "Körperschaften & Anstalten des Bundes"
+  },
+  {
+    "prefix": "993",
+    "jurisdiction": "Länder-Kooperation / Sonstige öffentliche Stellen",
+    "portal": "OZG-RE",
+    "note": "Einzelne Landes- & Sonderstellen"
+  },
+  {
+    "prefix": "01",
+    "jurisdiction": "Schleswig-Holstein",
+    "portal": "OZG-RE / XRechnung SH",
+    "note": "Amtlicher Regionalschlüssel (ARS) ab 01"
+  },
+  {
+    "prefix": "02",
+    "jurisdiction": "Freie und Hansestadt Hamburg",
+    "portal": "E-Rechnungsportal Hamburg",
+    "note": "Zentraler Rechnungseingang HH"
+  },
+  {
+    "prefix": "03",
+    "jurisdiction": "Niedersachsen",
+    "portal": "Niedersachsen / Peppol",
+    "note": "Landesbehörden & Kommunen ab 03"
+  },
+  {
+    "prefix": "04",
+    "jurisdiction": "Freie Hansestadt Bremen",
+    "portal": "Zentraler Rechnungseingang HB",
+    "note": "Land & Stadtgemeinden Bremen/Bremerhaven"
+  },
+  {
+    "prefix": "05",
+    "jurisdiction": "Nordrhein-Westfalen (NRW)",
+    "portal": "Vergabemarktplatz / E-Rechnung NRW",
+    "note": "ARS 05 (z. B. 05515 Münster, 05111 Düsseldorf)"
+  },
+  {
+    "prefix": "06",
+    "jurisdiction": "Hessen",
+    "portal": "E-Rechnungsportal Hessen",
+    "note": "Landesverwaltung Hessen ab 06"
+  },
+  {
+    "prefix": "07",
+    "jurisdiction": "Rheinland-Pfalz",
+    "portal": "ZRE RLP",
+    "note": "Land & Kommunen Rheinland-Pfalz"
+  },
+  {
+    "prefix": "08",
+    "jurisdiction": "Baden-Württemberg",
+    "portal": "Service-BW / Zentraler Eingang",
+    "note": "Landesbehörden BW ab 08"
+  },
+  {
+    "prefix": "09",
+    "jurisdiction": "Freistaat Bayern",
+    "portal": "BayernPortal / Peppol",
+    "note": "ARS 09 (z. B. 09162000 München)"
+  },
+  {
+    "prefix": "10",
+    "jurisdiction": "Saarland",
+    "portal": "OZG-RE Saarland",
+    "note": "Landesstellen Saarland ab 10"
+  },
+  {
+    "prefix": "11",
+    "jurisdiction": "Land Berlin",
+    "portal": "OZG-RE Berlin",
+    "note": "Berliner Senats- & Bezirksverwaltungen"
+  },
+  {
+    "prefix": "12",
+    "jurisdiction": "Brandenburg",
+    "portal": "OZG-RE Brandenburg",
+    "note": "Landesbehörden Brandenburg"
+  },
+  {
+    "prefix": "13",
+    "jurisdiction": "Mecklenburg-Vorpommern",
+    "portal": "OZG-RE MV",
+    "note": "Landesverwaltung MV"
+  },
+  {
+    "prefix": "14",
+    "jurisdiction": "Freistaat Sachsen",
+    "portal": "E-Rechnungsportal Sachsen",
+    "note": "Land & Kommunen Sachsen ab 14"
+  },
+  {
+    "prefix": "15",
+    "jurisdiction": "Sachsen-Anhalt",
+    "portal": "OZG-RE Sachsen-Anhalt",
+    "note": "Landesstellen Sachsen-Anhalt"
+  },
+  {
+    "prefix": "16",
+    "jurisdiction": "Freistaat Thüringen",
+    "portal": "E-Rechnung Thüringen",
+    "note": "Landesbehörden Thüringen"
+  }
+]

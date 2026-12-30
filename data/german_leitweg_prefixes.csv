@@ -1,0 +1,20 @@
+prefix,jurisdiction,portal,note
+991,Bund (unmittelbare Bundesverwaltung),ZRE (xrechnung.bund.de),Präfix 991 für Bundesministerien & Bundesbehörden
+992,Bund (mittelbare Bundesverwaltung / ZRE),ZRE / OZG-RE,Körperschaften & Anstalten des Bundes
+993,Länder-Kooperation / Sonstige öffentliche Stellen,OZG-RE,Einzelne Landes- & Sonderstellen
+01,Schleswig-Holstein,OZG-RE / XRechnung SH,Amtlicher Regionalschlüssel (ARS) ab 01
+02,Freie und Hansestadt Hamburg,E-Rechnungsportal Hamburg,Zentraler Rechnungseingang HH
+03,Niedersachsen,Niedersachsen / Peppol,Landesbehörden & Kommunen ab 03
+04,Freie Hansestadt Bremen,Zentraler Rechnungseingang HB,Land & Stadtgemeinden Bremen/Bremerhaven
+05,Nordrhein-Westfalen (NRW),Vergabemarktplatz / E-Rechnung NRW,"ARS 05 (z. B. 05515 Münster, 05111 Düsseldorf)"
+06,Hessen,E-Rechnungsportal Hessen,Landesverwaltung Hessen ab 06
+07,Rheinland-Pfalz,ZRE RLP,Land & Kommunen Rheinland-Pfalz
+08,Baden-Württemberg,Service-BW / Zentraler Eingang,Landesbehörden BW ab 08
+09,Freistaat Bayern,BayernPortal / Peppol,ARS 09 (z. B. 09162000 München)
+10,Saarland,OZG-RE Saarland,Landesstellen Saarland ab 10
+11,Land Berlin,OZG-RE Berlin,Berliner Senats- & Bezirksverwaltungen
+12,Brandenburg,OZG-RE Brandenburg,Landesbehörden Brandenburg
+13,Mecklenburg-Vorpommern,OZG-RE MV,Landesverwaltung MV
+14,Freistaat Sachsen,E-Rechnungsportal Sachsen,Land & Kommunen Sachsen ab 14
+15,Sachsen-Anhalt,OZG-RE Sachsen-Anhalt,Landesstellen Sachsen-Anhalt
+16,Freistaat Thüringen,E-Rechnung Thüringen,Landesbehörden Thüringen
